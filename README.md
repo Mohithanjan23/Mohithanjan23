@@ -20,8 +20,7 @@ I love turning abstract ideas into usable systems, blending clean design, scalab
 
 ### Currently Building / Working On
 
-- **Starfall** – Social web game inspired by *Among Us*  
-- Short films blending **psychological**, **sci-fi**, and **suspense**  
+- **Fixing Errors**
 
 ## Contribution Activity Game
 
